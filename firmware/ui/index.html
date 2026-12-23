@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#0d1420">
+<title>TineeBee</title>
+<style>
+:root{--bg:#0d1420;--fg:#f3f6fb;--mut:#a9b6c9;--line:#ffffff26;--bee:#ffc233;--ok:#54d69a;--bad:#ff6b5e;--glass:#0d1420c4}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;-webkit-user-select:none;user-select:none;touch-action:none;overscroll-behavior:none}
+button,input,select{font:inherit;color:inherit}
+#video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s}#video.on{opacity:1}
+#top{position:fixed;top:env(safe-area-inset-top);left:env(safe-area-inset-left);right:env(safe-area-inset-right);display:flex;gap:8px;align-items:center;padding:8px 10px;z-index:3;pointer-events:none}
+.chip{background:var(--glass);border-radius:8px;padding:5px 10px;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:14px}
+.chip b{font-weight:600}.chip.bad{background:#7a1d16}.chip.ok b{color:var(--ok)}.chip.warn b{color:var(--bee)}#state{margin-right:auto}
+#gear{pointer-events:auto;border:0;width:40px;height:40px;border-radius:8px;background:var(--glass);padding:8px}
+.zone{position:fixed;bottom:0;width:44%;height:74%;z-index:2;touch-action:none}#zl{left:0}#zr{right:0}
+.base{position:absolute;width:132px;height:132px;margin:-66px;border-radius:50%;border:2px solid #ffffff59;background:#0d142066;left:50%;bottom:calc(82px + env(safe-area-inset-bottom))}
+.base::before,.base::after{content:attr(data-v);position:absolute;left:0;right:0;text-align:center;font-size:12px;color:#fff;text-shadow:0 1px 3px #000}.base::before{top:3px}.base::after{content:attr(data-w);bottom:3px}
+.lr{position:absolute;top:50%;margin-top:-9px;font-size:12px;text-shadow:0 1px 3px #000}.lr.l{left:7px}.lr.r{right:7px}
+.knob{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:#ffffffd9;box-shadow:0 2px 10px #0008}.held .knob{background:var(--bee)}
+#mid{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:4;display:flex;flex-direction:column;gap:10px;align-items:center;width:132px}
+#go{width:132px;height:58px;border:0;border-radius:12px;background:var(--bee);color:#1d1500;font-size:20px;font-weight:700}#go[disabled]{background:#51596a;color:#c9d2e0}#go.land{background:#f3f6fb;color:#0d1420}
+#kill{position:relative;overflow:hidden;width:132px;height:40px;border-radius:10px;border:2px solid var(--bad);background:#0d1420cc;font-size:13px;font-weight:600}#kill i{position:absolute;inset:0;background:var(--bad);transform:scaleX(0);transform-origin:left;opacity:.8}#kill.press i{transform:scaleX(1);transition:transform .4s linear}#kill span{position:relative}
+#toast{position:fixed;top:calc(60px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);max-width:86vw;background:#fff;color:#14202f;border-radius:10px;padding:9px 16px;z-index:9;opacity:0;transition:opacity .2s;pointer-events:none;text-align:center;font-weight:600}#toast.on{opacity:1}
+#panel{position:fixed;top:0;bottom:0;right:0;width:min(430px,100vw);background:#121b2a;z-index:8;overflow-y:auto;touch-action:pan-y;transform:translateX(101%);transition:transform .2s;padding:12px calc(16px + env(safe-area-inset-right)) 30px 16px;box-shadow:-8px 0 30px #0008;visibility:hidden}#panel.on{transform:none;visibility:visible}
+#panel h2{font-size:16px;margin:22px 0 8px;color:var(--bee)}#panel p{margin:4px 0 8px;color:var(--mut);font-size:13px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;border-top:1px solid var(--line)}.row output{min-width:64px;text-align:right;font-variant-numeric:tabular-nums}.row input[type=range]{flex:1;accent-color:var(--bee)}
+.row input[type=checkbox]{width:22px;height:22px;accent-color:var(--bee)}select,input[type=text]{background:#1d293c;border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+.b{border:1px solid #ffffff45;background:#1d293c;border-radius:9px;padding:9px 14px}.b:active{background:#2b3a53}#hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}#panel #hd h2{margin:0}
+ul{list-style:none;margin:0;padding:0}li{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:7px 0}li b{color:var(--bad);font-weight:600}li.ok b{color:var(--ok)}
+#mot{display:grid;grid-template-columns:1fr 1fr;gap:8px}#mot .b{min-height:58px;line-height:1.35}
+#off{position:fixed;inset:0;background:var(--bg);z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:24px}#off.hide{display:none}#off strong{font-size:22px}#off span{color:var(--mut);max-width:34em}
+@media (orientation:portrait){.zone{height:46%}#mid{bottom:calc(200px + env(safe-area-inset-bottom))}#video{height:46%;object-fit:contain;top:58px}#top{flex-wrap:wrap}#toast{top:calc(110px + env(safe-area-inset-top))}}
+@media (max-height:340px){.base{transform:scale(.9);transform-origin:bottom}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<img id="video" alt="">
+<div id="top"><div class="chip" id="state"><b>接続中</b></div><div class="chip" id="hold"><b>位置保持</b></div><div class="chip" id="alt">高さ <b>–</b></div><div class="chip" id="bat">電池 <b>–</b></div><div class="chip" id="lnk">通信 <b>–</b></div>
+<button id="gear" aria-label="設定"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button></div>
+<div class="zone" id="zl"><div class="base"><span class="lr l"></span><span class="lr r"></span><div class="knob"></div></div></div>
+<div class="zone" id="zr"><div class="base"><span class="lr l"></span><span class="lr r"></span><div class="knob"></div></div></div>
+<div id="mid"><button id="kill"><i></i><span>緊急停止（長押し）</span></button><button id="go" disabled>離陸</button></div>
+<div id="toast" role="status"></div>
+<div id="panel" aria-label="設定">
+<div id="hd"><h2>飛行前チェック</h2><button class="b" id="x">閉じる</button></div><ul id="chk"></ul>
+<h2>飛ばし方</h2>
+<div class="row"><label for="spd">最高速度</label><input type="range" id="spd" min="0.3" max="1.5" step="0.1"><output></output></div>
+<div class="row"><label for="max">高さの上限</label><input type="range" id="max" min="1" max="3" step="0.1"><output></output></div>
+<div class="row"><label for="fen">離陸地点からの範囲</label><select id="fen"><option value="0">制限なし</option><option value="1.5">1.5 m</option><option value="3">3 m</option><option value="5">5 m</option></select></div>
+<div class="row"><label for="mode">スティック配置</label><select id="mode"><option value="0">右で前後左右（モード2）</option><option value="1">左で前後（モード1）</option></select></div>
+<div class="row"><label for="spo">スポーツモード（位置保持なし）</label><input type="checkbox" id="spo"></div>
+<h2>調整</h2>
+<p>水平な台に置いて押します。飛ばすと一方向へ流れるときに行ってください。</p><button class="b" id="lev">水平を記憶</button>
+<h2>床センサーの向き</h2><p id="wt">模様のある床の上で、機体を高さ30 cmほどに手で持ちます。プロペラは回りません。</p><button class="b" id="wz">確認を始める</button>
+<h2>モーターテスト</h2><p>プロペラを外して押すと、そのモーターだけが1.5秒回ります。</p>
+<div id="mot"><button class="b" data-m="1">M1 前左<br>時計回り</button><button class="b" data-m="4">M4 前右<br>反時計回り</button><button class="b" data-m="2">M2 後左<br>反時計回り</button><button class="b" data-m="3">M3 後右<br>時計回り</button></div>
+<h2>そのほか</h2>
+<div class="row"><label for="flip">映像の上下を反転</label><input type="checkbox" id="flip"></div>
+<div class="row"><label for="vol">ブザー音量</label><select id="vol"><option value="0">消音</option><option value="1">小</option><option value="2">大</option></select></div>
+<div class="row"><label for="pw">Wi-Fiパスワード</label><span><input type="text" id="pw" size="12" autocapitalize="off" autocomplete="off" placeholder="8文字以上"> <button class="b" id="pws">変更</button></span></div>
+<p>床センサーをパソコンの設定ソフトにつなぐときは、USBを接続してから押します。</p><button class="b" id="usb">床センサーのUSB中継</button> <button class="b" id="rst">設定を初期化</button>
+<p id="info"></p></div>
+<div id="off"><strong>機体に接続しています</strong><span>つながらないときは、スマホのWi-Fiが「TineeBee-」で始まる名前になっているか確認してください。</span></div>
+<script>
+const $=i=>document.getElementById(i),J=["待機中","離陸中","飛行中","着陸中"],
+EV={1:"電池が少ないため着陸しました。充電してください",2:"通信が切れたため着陸しました",3:"大きく傾いたためモーターを止めました",4:"緊急停止しました",6:"離陸できません。電池残量とプロペラの向きを確認してください",7:"床までの高さを測れないため着陸しました",8:"水平な床に置き、触れずに2秒待ってください",9:"床センサーの値が動きと合いません。位置保持を一時停止しました",10:"姿勢センサーの応答が途切れたため、モーターを止めました"};
+let ws,me,T={},last=0,opened=0,pc=-1,pt=0,seq=0,rtt=0,sent=0,ev=0,L=[0,0],R=[0,0],sport=false,mode1=false,edit=0,tt;
+function toast(m,ms=3500){const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),ms)}
+function cmd(s){if(ws&&ws.readyState==1)ws.send(s)}
+const rnd=()=>1+Math.floor(Math.random()*4e9),port=n=>location.hostname+":"+(+(location.port||80)+n);try{me=localStorage.me||(localStorage.me=rnd())}catch(e){me=rnd()}
+function shut(){if(ws){ws.onclose=ws.onmessage=null;ws.close();ws=null}}
+function open(){shut();const w=ws=new WebSocket("ws://"+port(2)+"/ws");opened=performance.now();sent=0;w.onopen=()=>w.send("id="+me);
+ w.onmessage=e=>{if(e.data[0]=="!"){toast(e.data.slice(1),4500);return}last=performance.now();if(sent){rtt=rtt*.8+(last-sent)*.2;sent=0}T=JSON.parse(e.data);show()};
+ w.onclose=()=>setTimeout(()=>{if(ws==w&&!document.hidden)open()},500)}
+function stick(id,out){const z=$(id),b=z.querySelector(".base"),k=z.querySelector(".knob");let pid=null,ox,oy;
+ const mv=e=>{let x=(e.clientX-ox)/58,y=(e.clientY-oy)/58,n=Math.hypot(x,y);if(n>1){x/=n;y/=n}out[0]=x;out[1]=-y;k.style.transform=`translate(${x*46}px,${y*46}px)`};
+ z.onpointerdown=e=>{if(pid!==null)return;pid=e.pointerId;z.setPointerCapture(pid);const r=z.getBoundingClientRect();ox=Math.min(Math.max(e.clientX,r.left+66),r.right-66);oy=Math.min(Math.max(e.clientY,r.top+66),r.bottom-66);b.style.left=ox-r.left+"px";b.style.bottom="auto";b.style.top=oy-r.top+"px";z.classList.add("held");mv(e)};
+ z.onpointermove=e=>{if(e.pointerId===pid)mv(e)};
+ z.onpointerup=z.onpointercancel=e=>{if(e.pointerId!==pid)return;pid=null;out[0]=out[1]=0;z.classList.remove("held");b.style.cssText="";k.style.transform=""}}
+function labels(){const s=(z,v,w,l,r)=>{const b=$(z).querySelector(".base");b.dataset.v=v;b.dataset.w=w;b.querySelector(".l").textContent=l;b.querySelector(".r").textContent=r};
+ mode1?(s("zl","前","後","左回","右回"),s("zr","上昇","下降","左","右")):(s("zl","上昇","下降","左回","右回"),s("zr","前","後","左","右"))}
+const ex=v=>{const a=Math.abs(v);return Math.sign(v)*Math.round(100*(.45*a+.55*a*a*a))},K={};
+onkeydown=e=>{if(e.target.tagName!="INPUT")K[e.key]=1;if(e.key=="Escape")cmd("kill")};onkeyup=e=>K[e.key]=0;
+setInterval(()=>{if(!ws||ws.readyState!=1)return;const k=(a,b)=>(K[a]?1:0)-(K[b]?1:0);
+ let up=(mode1?R[1]:L[1])+k("w","s"),yaw=-L[0]+k("a","d"),f=(mode1?L[1]:R[1])+k("ArrowUp","ArrowDown"),l=-R[0]+k("ArrowLeft","ArrowRight");const c=v=>ex(Math.max(-1,Math.min(1,v)));
+ const b=new Uint8Array(8);b[0]=84;b[1]=sport?1:0;b[2]=c(f);b[3]=c(l);b[4]=c(up);b[5]=c(yaw);b[6]=seq=(seq+1)&255;let s=0;for(let i=0;i<7;i++)s+=b[i];b[7]=s;if(b[6]%3==0&&!sent)sent=performance.now();ws.send(b)},33);
+function chip(id,html,c){const e=$(id);if(e.dataset.h!==html){e.innerHTML=html;e.dataset.h=html}e.className="chip "+(c||"")}
+function show(){const fly=T.st>0;$("off").classList.add("hide");
+ chip("state",`<b>${T.pilot?J[T.st]:"見学中（操縦は別の端末）"}</b>${T.sim?" シミュレータ":""}`,fly?"warn":"ok");
+ chip("hold",`<b>${sport?"スポーツ":T.hold?"位置保持":fly?"位置保持なし":T.flow?"位置保持 可":"床センサーなし"}</b>`,sport?"warn":T.hold||(!fly&&T.flow)?"ok":"warn");
+ chip("alt",`高さ <b>${(fly?T.h:Math.max(0,T.rng)).toFixed(1)} m</b>`);chip("bat",`電池 <b>${T.b}%</b>`,T.b<20?"bad":"");chip("lnk",`通信 <b>${Math.round(rtt)} ms</b>`,rtt>200?"bad":"");
+ const g=$("go"),ready=T.imu&&T.still&&!T.usb&&T.b>=15&&T.pilot;g.textContent=T.st==3?"着陸中":fly?"着陸":"離陸";g.className=fly?"land":"";g.disabled=!fly&&!ready;
+ if(T.ev!=ev){ev=T.ev;if(EV[ev])toast(EV[ev],6000)}
+ if(T.pic!==pc){pc=T.pic;pt=performance.now()}if(T.cam&&T.pilot){if(!$("video").src||performance.now()-pt>3500)cam()}else nocam();
+ if($("panel").classList.contains("on")){const C=[["姿勢センサー",T.imu,"応答なし"],["気圧センサー",T.baro,"応答なし"],["床センサー",T.flow,"信号なし"],["カメラ",T.cam,"なし（飛行は可能）"],["水平で静止",T.still||fly,"動いています"],["電池 "+T.v.toFixed(2)+" V",T.b>=15,"充電が必要"],["USBケーブル",!T.usb,"抜いてください"]];
+  $("chk").innerHTML=C.map(c=>`<li class="${c[1]?"ok":""}">${c[0]}<b>${c[1]?"OK":c[2]}</b></li>`).join("");
+  if(performance.now()>edit){const s=(i,v,t)=>{$(i).value=v;const o=$(i).parentNode.querySelector("output");if(o)o.textContent=t};s("spd",T.spd,T.spd.toFixed(1)+" m/s");s("max",T.max,T.max.toFixed(1)+" m");s("fen",T.fence);s("mode",T.m1);s("vol",T.vol);$("flip").checked=T.flip}
+  const W=$("wt"),B=$("wz");B.disabled=T.cal==1||T.cal==3;if(T.cal==1)W.textContent="今、機体を前へ約30 cm動かしてください（3秒）";else if(T.cal==2){W.textContent="前方向を確認しました。次は左方向です。";B.textContent="左方向を確認"}else if(T.cal==3)W.textContent="今、機体を左へ約30 cm動かしてください（3秒）";else if(T.cal==4){W.textContent="向きを保存しました。";B.textContent="もう一度確認"}else if(T.cal==9){W.textContent="判定できませんでした。明るい場所で、模様のある床の上をまっすぐ動かしてください。";B.textContent="やり直す"}
+  $("info").textContent=`制御周期 ${T.hz} Hz、床センサー方式 ${["未検出","Micolink","MSP","CORVON","MAVLink"][T.proto]}、距離 ${T.rng.toFixed(2)} m、流れ 前 ${T.fx.toFixed(2)} 左 ${T.fy.toFixed(2)}`}
+ if(mode1!=!!T.m1){mode1=!!T.m1;labels()}}
+function cam(){const v=$("video");pt=performance.now();v.onload=()=>v.classList.add("on");v.onerror=()=>{v.classList.remove("on");pt=performance.now()-2500};v.src=`http://${port(1)}/stream?`+Date.now()}
+function nocam(){const v=$("video");if(v.src){v.onload=v.onerror=null;v.classList.remove("on");v.removeAttribute("src")}}
+setInterval(()=>{const n=performance.now();if(!document.hidden&&n-last>1500){$("off").classList.remove("hide");if(n-Math.max(last,opened)>2500)open()}},500);
+document.addEventListener("visibilitychange",()=>{if(document.hidden){shut();nocam()}else open()});
+$("go").onclick=()=>cmd(T.st==1||T.st==2?"land":"takeoff");
+let kt;const ks=e=>{e.preventDefault();$("kill").classList.add("press");kt=setTimeout(()=>{cmd("kill");$("kill").classList.remove("press")},400)},ke=()=>{clearTimeout(kt);$("kill").classList.remove("press")};$("kill").onpointerdown=ks;$("kill").onpointerup=$("kill").onpointerleave=$("kill").onpointercancel=ke;
+$("gear").onclick=()=>{$("panel").classList.add("on")};$("x").onclick=()=>$("panel").classList.remove("on");
+const set=(i,n,f)=>{$(i).oninput=e=>{edit=performance.now()+1200;const o=$(i).parentNode.querySelector("output");if(o)o.textContent=(+e.target.value).toFixed(1)+(i=="spd"?" m/s":" m")};$(i).onchange=e=>{edit=performance.now()+700;cmd(n+"="+(f?f(e.target):e.target.value))}};
+set("spd","speed");set("max","height");set("fen","fence");set("mode","mode1");set("vol","volume");set("flip","flipcam",t=>t.checked?1:0);$("spo").onchange=e=>sport=e.target.checked;
+$("lev").onclick=()=>cmd("level");$("wz").onclick=()=>cmd("flowcal="+(T.cal==2?2:1));$("pws").onclick=()=>cmd("password="+$("pw").value.trim());$("usb").onclick=()=>cmd("flowusb");let ra=0;$("rst").onclick=()=>{if(performance.now()-ra<3000)cmd("reset");else{ra=performance.now();toast("もう一度押すと、水平や向きの記憶も消えます")}};
+document.querySelectorAll("#mot .b").forEach(b=>b.onclick=()=>cmd("motor="+b.dataset.m));
+document.addEventListener("contextmenu",e=>e.preventDefault());document.addEventListener("touchmove",e=>{if(!e.target.closest("#panel"))e.preventDefault()},{passive:false});
+stick("zl",L);stick("zr",R);labels();if(!document.hidden)open();
+</script></body></html>
