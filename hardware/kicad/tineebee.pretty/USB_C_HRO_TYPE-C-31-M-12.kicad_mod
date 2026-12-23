@@ -314,7 +314,7 @@
 	)
 	(pad "SH" thru_hole oval
 		(at -4.32 -3.13)
-		(size 1 2.1)
+		(size 1.2 2.3)
 		(drill oval 0.6 1.7)
 		(property pad_prop_mechanical)
 		(layers "*.Cu" "*.Mask")
@@ -323,7 +323,7 @@
 	)
 	(pad "SH" thru_hole oval
 		(at -4.32 1.05)
-		(size 1 1.6)
+		(size 1.2 1.8)
 		(drill oval 0.6 1.2)
 		(property pad_prop_mechanical)
 		(layers "*.Cu" "*.Mask")
@@ -332,7 +332,7 @@
 	)
 	(pad "SH" thru_hole oval
 		(at 4.32 -3.13)
-		(size 1 2.1)
+		(size 1.2 2.3)
 		(drill oval 0.6 1.7)
 		(property pad_prop_mechanical)
 		(layers "*.Cu" "*.Mask")
@@ -341,7 +341,7 @@
 	)
 	(pad "SH" thru_hole oval
 		(at 4.32 1.05)
-		(size 1 1.6)
+		(size 1.2 1.8)
 		(drill oval 0.6 1.2)
 		(property pad_prop_mechanical)
 		(layers "*.Cu" "*.Mask")

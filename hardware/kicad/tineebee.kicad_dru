@@ -1,0 +1,27 @@
+(version 1)
+
+# 国内の基板メーカーの公開基準に合わせた追加の規則（2026-12-23 確認）
+#   ユニクラフト：プリント基板デザインルール・製造基準書 Ver. 2.1.0
+#   P板.com：リジッド基板製造基準書
+# 2社で基準が違うところは、厳しいほうを使う。
+
+(rule "plane to board edge"
+	(condition "A.Type == 'Zone' || B.Type == 'Zone'")
+	(constraint edge_clearance (min 0.50mm)))
+
+(rule "unplated hole to outer copper"
+	(condition "A.Pad_Type == 'NPTH, mechanical' || B.Pad_Type == 'NPTH, mechanical'")
+	(constraint hole_clearance (min 0.30mm)))
+
+(rule "unplated hole to inner copper"
+	(layer inner)
+	(condition "A.Pad_Type == 'NPTH, mechanical' || B.Pad_Type == 'NPTH, mechanical'")
+	(constraint hole_clearance (min 0.50mm)))
+
+(rule "inner plane to via hole"
+	(layer inner)
+	(condition "A.Type == 'Zone' && B.Type == 'Via'")
+	(constraint hole_clearance (min 0.40mm)))
+
+(rule "hole to hole"
+	(constraint hole_to_hole (min 0.30mm)))
