@@ -4239,7 +4239,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/tineebee.3dshapes/HC-1.25-2PWT.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.625 -1.53 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -5740,7 +5740,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/tineebee.3dshapes/HC-1.25-2PWT.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.625 -1.53 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16919,13 +16919,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/tineebee.3dshapes/TYPE-C-31-M-12.step"
 			(offset
-				(xyz 0 1.57 0)
+				(xyz 0 -1.05 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -18257,7 +18257,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/tineebee.3dshapes/HC-1.25-2PWT.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.625 -1.53 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19474,7 +19474,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/tineebee.3dshapes/HC-1.25-2PWT.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.625 -1.53 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23756,7 +23756,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/tineebee.3dshapes/MSK12C02.step"
 			(offset
-				(xyz 0 0.25 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24196,7 +24196,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 270)
+				(xyz 0 0 0)
 			)
 		)
 	)
