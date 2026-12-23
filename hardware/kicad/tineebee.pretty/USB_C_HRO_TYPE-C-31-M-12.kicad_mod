@@ -57,7 +57,7 @@
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -4.7 -1.9)
-		(end -4.7 0.1)
+		(end -4.7 -0.1)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -66,7 +66,7 @@
 		(uuid "9513b845-7495-41b4-99da-c8a12a5f4b76")
 	)
 	(fp_line
-		(start -4.7 2)
+		(start -4.7 2.2)
 		(end -4.7 2.95)
 		(stroke
 			(width 0.12)
@@ -77,7 +77,7 @@
 	)
 	(fp_line
 		(start 4.7 -1.9)
-		(end 4.7 0.1)
+		(end 4.7 -0.1)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -86,7 +86,7 @@
 		(uuid "177e7db1-b916-4e65-ace8-532e6e1f85db")
 	)
 	(fp_line
-		(start 4.7 2)
+		(start 4.7 2.2)
 		(end 4.7 2.95)
 		(stroke
 			(width 0.12)
@@ -201,14 +201,14 @@
 		(uuid "4558f1f0-2fa3-46e1-a220-284fa2707bb5")
 	)
 	(pad "A1" smd roundrect
-		(at -3.25 -4.045)
+		(at -3.2 -4.045)
 		(size 0.6 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "245fae56-8b58-4bd8-bbf1-36624dc3fa3e")
 	)
 	(pad "A4" smd roundrect
-		(at -2.45 -4.045)
+		(at -2.4 -4.045)
 		(size 0.6 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
@@ -243,28 +243,28 @@
 		(uuid "46ecdf8a-0917-4257-a388-b77e7451dc23")
 	)
 	(pad "A9" smd roundrect
-		(at 2.45 -4.045)
+		(at 2.4 -4.045)
 		(size 0.6 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "a35f3da7-7460-43f1-99b7-9ed521817778")
 	)
 	(pad "A12" smd roundrect
-		(at 3.25 -4.045)
+		(at 3.2 -4.045)
 		(size 0.6 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "3795b0f1-50f9-473e-9d26-381fc08b3c2d")
 	)
 	(pad "B1" smd roundrect
-		(at 3.25 -4.045)
+		(at 3.2 -4.045)
 		(size 0.6 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "c9e8a0db-2a60-41d9-b783-6c4e64a8fb5d")
 	)
 	(pad "B4" smd roundrect
-		(at 2.45 -4.045)
+		(at 2.4 -4.045)
 		(size 0.6 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
@@ -299,14 +299,14 @@
 		(uuid "09bb6e12-e7e5-4788-b43e-4cc6c50a557a")
 	)
 	(pad "B9" smd roundrect
-		(at -2.45 -4.045)
+		(at -2.4 -4.045)
 		(size 0.6 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "70539c09-2020-4a42-a156-43d1513170d0")
 	)
 	(pad "B12" smd roundrect
-		(at -3.25 -4.045)
+		(at -3.2 -4.045)
 		(size 0.6 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
@@ -323,8 +323,8 @@
 	)
 	(pad "SH" thru_hole oval
 		(at -4.32 1.05)
-		(size 1.2 1.8)
-		(drill oval 0.6 1.2)
+		(size 1.2 2)
+		(drill oval 0.6 1.4)
 		(property pad_prop_mechanical)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -341,8 +341,8 @@
 	)
 	(pad "SH" thru_hole oval
 		(at 4.32 1.05)
-		(size 1.2 1.8)
-		(drill oval 0.6 1.2)
+		(size 1.2 2)
+		(drill oval 0.6 1.4)
 		(property pad_prop_mechanical)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)

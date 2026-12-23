@@ -4065,7 +4065,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+			(property "Footprint" "tineebee:SOT-563_DRL0006A"
 				(at 0 0 0)
 				(hide yes)
 				(effects
@@ -6584,7 +6584,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm"
+			(property "Footprint" "tineebee:LGA-14_3x2.5mm_BMI270"
 				(at 0 0 0)
 				(hide yes)
 				(effects
@@ -12316,7 +12316,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 182.88 167.64 0)
 			(hide yes)
 			(effects
@@ -12325,7 +12325,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 182.88 167.64 0)
 			(hide yes)
 			(effects
@@ -12334,7 +12334,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 182.88 167.64 0)
 			(hide yes)
 			(effects
@@ -12676,7 +12676,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "tineebee:C_0805_2012Metric_GRM21"
 			(at 228.6 54.61 0)
 			(hide yes)
 			(effects
@@ -12703,7 +12703,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 228.6 54.61 0)
 			(hide yes)
 			(effects
@@ -12712,7 +12712,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 228.6 54.61 0)
 			(hide yes)
 			(effects
@@ -12721,7 +12721,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 228.6 54.61 0)
 			(hide yes)
 			(effects
@@ -12870,7 +12870,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 240.03 54.61 0)
 			(hide yes)
 			(effects
@@ -12879,7 +12879,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 240.03 54.61 0)
 			(hide yes)
 			(effects
@@ -12888,7 +12888,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 240.03 54.61 0)
 			(hide yes)
 			(effects
@@ -13181,7 +13181,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
+		(property "Footprint" "tineebee:L_1008_2520Metric_DFE252012F"
 			(at 259.08 33.02 0)
 			(hide yes)
 			(effects
@@ -13208,7 +13208,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98348"
+		(property "LCSC" "C435392"
 			(at 259.08 33.02 0)
 			(hide yes)
 			(effects
@@ -13217,7 +13217,7 @@
 				)
 			)
 		)
-		(property "MPN" "WPN252012H1R0MT"
+		(property "MPN" "DFE252012F-1R0M=P2"
 			(at 259.08 33.02 0)
 			(hide yes)
 			(effects
@@ -13226,7 +13226,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" ""
 			(at 259.08 33.02 0)
 			(hide yes)
 			(effects
@@ -13678,7 +13678,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "tineebee:C_0805_2012Metric_GRM21"
 			(at 288.29 54.61 0)
 			(hide yes)
 			(effects
@@ -13705,7 +13705,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 288.29 54.61 0)
 			(hide yes)
 			(effects
@@ -13714,7 +13714,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 288.29 54.61 0)
 			(hide yes)
 			(effects
@@ -13723,7 +13723,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 288.29 54.61 0)
 			(hide yes)
 			(effects
@@ -13856,7 +13856,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "tineebee:C_0805_2012Metric_GRM21"
 			(at 299.72 54.61 0)
 			(hide yes)
 			(effects
@@ -13883,7 +13883,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 299.72 54.61 0)
 			(hide yes)
 			(effects
@@ -13892,7 +13892,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 299.72 54.61 0)
 			(hide yes)
 			(effects
@@ -13901,7 +13901,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 299.72 54.61 0)
 			(hide yes)
 			(effects
@@ -14061,7 +14061,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 311.15 54.61 0)
 			(hide yes)
 			(effects
@@ -14070,7 +14070,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 311.15 54.61 0)
 			(hide yes)
 			(effects
@@ -14079,7 +14079,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 311.15 54.61 0)
 			(hide yes)
 			(effects
@@ -14282,7 +14282,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+		(property "Footprint" "tineebee:SOT-563_DRL0006A"
 			(at 350.52 58.42 0)
 			(hide yes)
 			(effects
@@ -14684,7 +14684,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
+		(property "Footprint" "tineebee:L_1008_2520Metric_DFE252012F"
 			(at 344.17 48.26 0)
 			(hide yes)
 			(effects
@@ -14711,7 +14711,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98348"
+		(property "LCSC" "C435392"
 			(at 344.17 48.26 0)
 			(hide yes)
 			(effects
@@ -14720,7 +14720,7 @@
 				)
 			)
 		)
-		(property "MPN" "WPN252012H1R0MT"
+		(property "MPN" "DFE252012F-1R0M=P2"
 			(at 344.17 48.26 0)
 			(hide yes)
 			(effects
@@ -14729,7 +14729,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" ""
 			(at 344.17 48.26 0)
 			(hide yes)
 			(effects
@@ -15154,7 +15154,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "tineebee:C_0805_2012Metric_GRM21"
 			(at 379.73 59.69 0)
 			(hide yes)
 			(effects
@@ -15181,7 +15181,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 379.73 59.69 0)
 			(hide yes)
 			(effects
@@ -15190,7 +15190,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 379.73 59.69 0)
 			(hide yes)
 			(effects
@@ -15199,7 +15199,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 379.73 59.69 0)
 			(hide yes)
 			(effects
@@ -16698,7 +16698,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "tineebee:C_0805_2012Metric_GRM21"
 			(at 228.6 129.54 0)
 			(hide yes)
 			(effects
@@ -16725,7 +16725,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 228.6 129.54 0)
 			(hide yes)
 			(effects
@@ -16734,7 +16734,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 228.6 129.54 0)
 			(hide yes)
 			(effects
@@ -16743,7 +16743,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 228.6 129.54 0)
 			(hide yes)
 			(effects
@@ -16886,7 +16886,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 240.03 129.54 0)
 			(hide yes)
 			(effects
@@ -16895,7 +16895,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 240.03 129.54 0)
 			(hide yes)
 			(effects
@@ -16904,7 +16904,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 240.03 129.54 0)
 			(hide yes)
 			(effects
@@ -20687,7 +20687,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 474.98 49.53 0)
 			(hide yes)
 			(effects
@@ -20696,7 +20696,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 474.98 49.53 0)
 			(hide yes)
 			(effects
@@ -20705,7 +20705,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 474.98 49.53 0)
 			(hide yes)
 			(effects
@@ -21454,7 +21454,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 474.98 85.09 0)
 			(hide yes)
 			(effects
@@ -21463,7 +21463,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 474.98 85.09 0)
 			(hide yes)
 			(effects
@@ -21472,7 +21472,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 474.98 85.09 0)
 			(hide yes)
 			(effects
@@ -22253,7 +22253,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 482.6 123.19 0)
 			(hide yes)
 			(effects
@@ -22262,7 +22262,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 482.6 123.19 0)
 			(hide yes)
 			(effects
@@ -22271,7 +22271,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 482.6 123.19 0)
 			(hide yes)
 			(effects
@@ -22914,7 +22914,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 494.03 161.29 0)
 			(hide yes)
 			(effects
@@ -22923,7 +22923,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 494.03 161.29 0)
 			(hide yes)
 			(effects
@@ -22932,7 +22932,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 494.03 161.29 0)
 			(hide yes)
 			(effects
@@ -23177,7 +23177,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm"
+		(property "Footprint" "tineebee:LGA-14_3x2.5mm_BMI270"
 			(at 62.23 238.76 0)
 			(hide yes)
 			(effects
@@ -23839,7 +23839,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 25.4 264.16 0)
 			(hide yes)
 			(effects
@@ -23848,7 +23848,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 25.4 264.16 0)
 			(hide yes)
 			(effects
@@ -23857,7 +23857,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 25.4 264.16 0)
 			(hide yes)
 			(effects
@@ -24000,7 +24000,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 36.83 264.16 0)
 			(hide yes)
 			(effects
@@ -24009,7 +24009,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 36.83 264.16 0)
 			(hide yes)
 			(effects
@@ -24018,7 +24018,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 36.83 264.16 0)
 			(hide yes)
 			(effects
@@ -25068,7 +25068,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 101.6 264.16 0)
 			(hide yes)
 			(effects
@@ -25077,7 +25077,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 101.6 264.16 0)
 			(hide yes)
 			(effects
@@ -25086,7 +25086,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 101.6 264.16 0)
 			(hide yes)
 			(effects
@@ -25229,7 +25229,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 113.03 264.16 0)
 			(hide yes)
 			(effects
@@ -25238,7 +25238,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 113.03 264.16 0)
 			(hide yes)
 			(effects
@@ -25247,7 +25247,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 113.03 264.16 0)
 			(hide yes)
 			(effects
@@ -26363,7 +26363,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 186.69 262.89 0)
 			(hide yes)
 			(effects
@@ -26372,7 +26372,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 186.69 262.89 0)
 			(hide yes)
 			(effects
@@ -26381,7 +26381,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 186.69 262.89 0)
 			(hide yes)
 			(effects
@@ -27315,7 +27315,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 55.88 340.36 0)
 			(hide yes)
 			(effects
@@ -27324,7 +27324,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 55.88 340.36 0)
 			(hide yes)
 			(effects
@@ -27333,7 +27333,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 55.88 340.36 0)
 			(hide yes)
 			(effects
@@ -27692,7 +27692,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "tineebee:C_0805_2012Metric_GRM21"
 			(at 76.2 364.49 0)
 			(hide yes)
 			(effects
@@ -27719,7 +27719,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 76.2 364.49 0)
 			(hide yes)
 			(effects
@@ -27728,7 +27728,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 76.2 364.49 0)
 			(hide yes)
 			(effects
@@ -27737,7 +27737,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 76.2 364.49 0)
 			(hide yes)
 			(effects
@@ -28607,7 +28607,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 149.86 340.36 0)
 			(hide yes)
 			(effects
@@ -28616,7 +28616,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 149.86 340.36 0)
 			(hide yes)
 			(effects
@@ -28625,7 +28625,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 149.86 340.36 0)
 			(hide yes)
 			(effects
@@ -28984,7 +28984,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "tineebee:C_0805_2012Metric_GRM21"
 			(at 170.18 364.49 0)
 			(hide yes)
 			(effects
@@ -29011,7 +29011,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 170.18 364.49 0)
 			(hide yes)
 			(effects
@@ -29020,7 +29020,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 170.18 364.49 0)
 			(hide yes)
 			(effects
@@ -29029,7 +29029,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 170.18 364.49 0)
 			(hide yes)
 			(effects
@@ -29899,7 +29899,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 243.84 340.36 0)
 			(hide yes)
 			(effects
@@ -29908,7 +29908,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 243.84 340.36 0)
 			(hide yes)
 			(effects
@@ -29917,7 +29917,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 243.84 340.36 0)
 			(hide yes)
 			(effects
@@ -30276,7 +30276,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "tineebee:C_0805_2012Metric_GRM21"
 			(at 264.16 364.49 0)
 			(hide yes)
 			(effects
@@ -30303,7 +30303,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 264.16 364.49 0)
 			(hide yes)
 			(effects
@@ -30312,7 +30312,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 264.16 364.49 0)
 			(hide yes)
 			(effects
@@ -30321,7 +30321,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 264.16 364.49 0)
 			(hide yes)
 			(effects
@@ -31191,7 +31191,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 337.82 340.36 0)
 			(hide yes)
 			(effects
@@ -31200,7 +31200,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 337.82 340.36 0)
 			(hide yes)
 			(effects
@@ -31209,7 +31209,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 337.82 340.36 0)
 			(hide yes)
 			(effects
@@ -31568,7 +31568,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "tineebee:C_0805_2012Metric_GRM21"
 			(at 358.14 364.49 0)
 			(hide yes)
 			(effects
@@ -31595,7 +31595,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 358.14 364.49 0)
 			(hide yes)
 			(effects
@@ -31604,7 +31604,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 358.14 364.49 0)
 			(hide yes)
 			(effects
@@ -31613,7 +31613,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 358.14 364.49 0)
 			(hide yes)
 			(effects
@@ -32950,7 +32950,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 508 223.52 0)
 			(hide yes)
 			(effects
@@ -32959,7 +32959,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 508 223.52 0)
 			(hide yes)
 			(effects
@@ -32968,7 +32968,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 508 223.52 0)
 			(hide yes)
 			(effects
@@ -33111,7 +33111,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C71629"
 			(at 519.43 223.52 0)
 			(hide yes)
 			(effects
@@ -33120,7 +33120,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM155R71C104KA88D"
 			(at 519.43 223.52 0)
 			(hide yes)
 			(effects
@@ -33129,7 +33129,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" ""
 			(at 519.43 223.52 0)
 			(hide yes)
 			(effects

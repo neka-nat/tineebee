@@ -27,7 +27,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm"
+		(property "Footprint" "tineebee:LGA-14_3x2.5mm_BMI270"
 			(at 0 0 0)
 			(hide yes)
 			(effects
@@ -837,7 +837,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+		(property "Footprint" "tineebee:SOT-563_DRL0006A"
 			(at 0 0 0)
 			(hide yes)
 			(effects

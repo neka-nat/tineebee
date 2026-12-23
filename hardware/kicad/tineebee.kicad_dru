@@ -25,3 +25,12 @@
 
 (rule "hole to hole"
 	(constraint hole_to_hole (min 0.30mm)))
+
+(rule "track to board edge"
+	(condition "A.Type == 'Track' || B.Type == 'Track'")
+	(constraint edge_clearance (min 0.50mm)))
+
+# 穴の縁から基板の端まで1.0 mm以上。銅（ランド）で測るので、ランドの幅0.1 mmを引いた値にする
+(rule "via to board edge"
+	(condition "A.Type == 'Via' || B.Type == 'Via'")
+	(constraint edge_clearance (min 0.90mm)))

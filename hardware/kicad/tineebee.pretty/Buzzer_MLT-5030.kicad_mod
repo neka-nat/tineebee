@@ -52,22 +52,22 @@
 	)
 	(attr smd)
 	(pad "1" smd roundrect
-		(at -1.75 -2.29)
-		(size 1.12 2.425)
+		(at -1.7 -1.75)
+		(size 1.4 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.2)
+		(roundrect_rratio 0.15)
 	)
 	(pad "2" smd roundrect
-		(at -1.75 2.29)
-		(size 1.12 2.425)
+		(at -1.7 1.75)
+		(size 1.4 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.2)
+		(roundrect_rratio 0.15)
 	)
 	(pad "" smd roundrect
-		(at 1.75 -2.29)
-		(size 1.12 2.425)
+		(at 1.7 -1.75)
+		(size 1.4 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.2)
+		(roundrect_rratio 0.15)
 	)
 	(fp_rect
 		(start -2.6 -2.6)
@@ -108,7 +108,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.95 2.72)
+		(start -0.8 2.72)
 		(end 2.72 2.72)
 		(stroke
 			(width 0.12)
@@ -117,8 +117,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.95 -2.72)
-		(end 0.95 -2.72)
+		(start -0.8 -2.72)
+		(end 0.8 -2.72)
 		(stroke
 			(width 0.12)
 			(type solid)

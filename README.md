@@ -11,7 +11,7 @@
 | 大きさ、重さ | 131 × 118 × 31 mm、約62 g（計算値） |
 | 飛行時間 | 5～6分の見込み（計算では6.4～7.9分） |
 | 操縦 | スマホのブラウザー。アプリ不要 |
-| 費用 | 1機約¥73,600（基板を国内で2枚作る場合）。初回の購入は約¥143,800と部品の送料 |
+| 費用 | 1機約¥73,600（基板を国内の会社に2枚頼む場合）。初回の購入は約¥143,800と部品の送料 |
 | 印刷 | Bambu Lab A1 miniで約1時間、PETG約15 g、サポートなし |
 | 組み立て | ねじ4本。はんだ付け不要 |
 
@@ -27,7 +27,7 @@
 | 場所 | 内容 |
 |---|---|
 | [docs/assembly-manual.pdf](docs/assembly-manual.pdf) | 組み立てマニュアル（[Markdown版](docs/assembly-manual.md)） |
-| [docs/order-list.md](docs/order-list.md) | 発注先リスト。国内の会社に基板を頼む手順と、問い合わせの文例も含む |
+| [docs/order-list.md](docs/order-list.md) | 発注先リスト。ユニクラフトに基板を頼む手順と、見積もりのときに貼る文も含む |
 | [docs/design.md](docs/design.md) | 設計資料。M5Stamp Flyとの違い、確認した結果、出典 |
 | [bom/BOM_TineeBee.xlsx](bom/BOM_TineeBee.xlsx) | BOM。機体の部品、基板の部品、費用の計算、発注先 |
 | `cad/3mf` | 印刷用のファイル（A1 mini用、印刷設定入り） |
